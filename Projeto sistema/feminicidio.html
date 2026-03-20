@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Denunciar Violência Doméstica | Canal de Ética</title>
+    <link rel="stylesheet" href="style-feminicidio.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <div class="bg-animated"></div>
+
+    <nav>
+        <a href="index.html" class="voltar">← Voltar ao Início</a>
+        <div class="logo">CANAL DE ÉTICA</div>
+    </nav>
+
+    <div class="container-fotos">
+    <img src="https://www.osasco.sp.leg.br/images/news/176/759x500/5bb5bf5adda676f865cfa01dd93ee5bb.png" alt="Ilustração 1">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXNKqLFbZbLiGJWRg0bZ-qJrRAnjB-dow_Ng&s" alt="Ilustração 2">
+</div>
+
+
+
+
+
+
+
+
+    <main class="container">
+        <section class="info-top">
+            <h1>Feminicídio e Violência Doméstica</h1>
+            <div class="badges">
+                <span>Lei Maria da Penha (11.340)</span>
+                <span>Ligue 180</span>
+            </div>
+            <p>A violência contra a mulher pode ser física, psicológica, sexual, patrimonial ou moral. O feminicídio é a instância máxima dessa violência. *Não se cale.*</p>
+            <div class="alert-box">
+                <strong>Sigilo Garantido:</strong> Este formulário não exige seu nome e os dados são apagados do navegador após o envio.
+            </div>
+        </section>
+
+        <section class="form-section">
+            <form id="form-feminicidio">
+                <div class="form-group">
+                    <label>Tipo de Violência Observada</label>
+                    <select required>
+                        <option value="">Selecione uma opção</option>
+                        <option value="fisica">Violência Física</option>
+                        <option value="psicologica">Violência Psicológica / Ameaça</option>
+                        <option value="patrimonial">Controle de Dinheiro / Bens</option>
+                        <option value="outro">Outro tipo</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Há risco imediato de vida?</label>
+                    <div class="radio-group">
+                        <input type="radio" name="risco" value="sim"> Sim
+                        <input type="radio" name="risco" value="nao"> Não
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Relato da Ocorrência</label>
+                    <textarea rows="6" placeholder="Descreva o que está acontecendo. Se souber o endereço da vítima, informe aqui para averiguação." required></textarea>
+                </div>
+
+                <button type="submit" class="btn-enviar">ENVIAR RELATO SIGILOSO</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="script-feminicidio.js"></script>
+</body>
+</html>
